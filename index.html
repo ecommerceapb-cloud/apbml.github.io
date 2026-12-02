@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Gestão ML - Uso Interno</title></head>
+<body style="font-family:sans-serif;max-width:600px;margin:40px auto">
+  <h1>Bot de Promoções</h1>
+  <p>Ferramenta de uso interno para gerenciar a participação dos meus próprios anúncios nas promoções do Mercado Livre.</p>
+  <p id="codigo"></p>
+  <script>
+    const c = new URLSearchParams(location.search).get('code');
+    if (c) document.getElementById('codigo').innerHTML =
+      '<b>Autorização recebida. Código:</b><br><code>' + c + '</code>';
+  </script>
+</body>
+</html>
